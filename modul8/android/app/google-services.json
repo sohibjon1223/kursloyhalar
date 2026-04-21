@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "854730542435",
+    "project_id": "najottalim-40e5d",
+    "storage_bucket": "najottalim-40e5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:854730542435:android:b7c686fb1ad3b55b075756",
+        "android_client_info": {
+          "package_name": "com.example.modul8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoiF0rFiiq4s9xsfCzE23BZfE2Pa3_I8A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
